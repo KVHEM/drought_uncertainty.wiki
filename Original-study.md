@@ -4,6 +4,6 @@ The [motivation](https://github.com/KVHEM/drought_uncertainty/wiki/Motivation) o
 
 The [methods](https://github.com/KVHEM/drought_uncertainty/wiki/Methods) include robust statistical analysis on the simulation results of the mhm model on reconstructed and observational [data](https://github.com/KVHEM/drought_uncertainty/wiki/Dataset). 
 
-Among each many [results](https://github.com/KVHEM/drought_uncertainty/wiki/Mhm-model-results), the study suggests that the recent droughts of 2003 and 2015 are not such extreme in a continental perspective.
+Among its many [results](https://github.com/KVHEM/drought_uncertainty/wiki/Mhm-model-results), the study suggests that the recent droughts of 2003 and 2015 are not such extreme in a continental perspective.
 
  
