@@ -8,7 +8,7 @@ Use the snake notation in names -- separate the words with underscores.
 `lower_case_with_underscores <- function(x)`
 
 ## **Line length**
-The maximum line length should go under 80 characters always, where is it possible and reasonable. There is a guide in RStudio IDE for that.\\Go to:\par  \textit{Options} > \textit{Code} > \textit{Display} > \textit{Show margin} (80).
+The maximum line length should go under 80 characters always, where is it possible and reasonable. There is a guide in RStudio IDE for that.     Go to:     *Options* > *Code* > *Display* > *Show margin(80)*.
 
 ## Spacing
 Always place space after comma.
@@ -29,14 +29,16 @@ Indent with two spaces. A tab could be a different number of columns depending o
 
 ## Braces
 ### Curly braces    
-Opening curly brace should never go on its own line. The closing one always should.
+Opening curly brace should never go on its own line. The closing one always should.    
+*example:*      
 ```
 for (i in 1:20) {      
   a[i] <- b      
 }
 ```
 ### Lonely else
-Always surround else with braces.
+Always surround else with braces.     
+*example:*      
 ```
 if (condition) {
 ...
@@ -49,7 +51,7 @@ if (condition) {
 ### Comments
 Use comments wherever the code chunk is not understandable on first sight.
 When creating new function, next first line should give a comprehensive.       
-*example:*     
+*example:*        
 ```
 # Create histogram of frequency of campaigns.
 hist(df$pct.spent,
@@ -59,6 +61,8 @@ hist(df$pct.spent,
   ylab   = "Frequency (count of campaignids)")
 ```
 ### Function documentation
+Try to describe function purpose and properties in the defintion.     
+*example:*      
 ```
 dot_product <- function(x, y, ) {
 # Computes dot product of two vector inputs.
@@ -72,6 +76,8 @@ dot_product <- function(x, y, ) {
 }	
 ```
 
+## TODO's
+In general, do not use them since the Issues feature on GitHub is much more capable.     
 
 
 
