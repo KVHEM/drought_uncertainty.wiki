@@ -77,7 +77,7 @@ dot_product <- function(x, y, ) {
 ```
 
 ## TODO's
-In general, do not use them since the Issues feature on GitHub is much more capable.     
+In general, do not use them since the [Issues](https://github.com/KVHEM/drought_uncertainty/issues) feature on GitHub is much more capable.     
 
 
 
