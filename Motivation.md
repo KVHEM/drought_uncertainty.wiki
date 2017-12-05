@@ -1,4 +1,4 @@
-* hot dry summers 2003^1^, 2010, 2013 and 2015^2^, Ionita, M. et al., 2015
+* hot dry summers 2003<sup>1, 2010, 2013 and 2015^2^, Ionita, M. et al., 2015
 * (paleo-) climatic reconstructions to describe flow^3^, floods^4^, average^5^ or extreme^6^ rainfall and drought^7^
 * except of regional studies just description of meteorological drought
 * majority studies start in second half of the 20th century
