@@ -1,0 +1,1 @@
+_Note for contributors_: Please see (and follow) our [scripting rules](https://github.com/KVHEM/drought_uncertainty/wiki/Scripting-rules). Thank you!
