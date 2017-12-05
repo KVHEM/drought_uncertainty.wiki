@@ -2,5 +2,5 @@ Welcome to the drought_uncertainty wiki!
 
 Our aim is to estimate the uncertainty in the mhm model simulation results. To achieve this:
 
-1. A [database]https://github.com/KVHEM/drought_uncertainty/wiki/Database-design) was created.
+1. A [database](https://github.com/KVHEM/drought_uncertainty/wiki/Database-design) was created.
 2. Relevant literature has been analyzed.
