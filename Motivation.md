@@ -1,1 +1,1 @@
-hot dry summers 2003\*Fink, A. H. et al., 2003, 2010, 2013 and 2015\*Laaha, G. et al., 2015, Ionita, M. et al., 2015
+* hot dry summers 2003\*Fink, A. H. et al., 2003, 2010, 2013 and 2015\*Laaha, G. et al., 2015, Ionita, M. et al., 2015
