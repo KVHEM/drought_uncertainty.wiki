@@ -1,6 +1,8 @@
 Data were [imported](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/import_data.R) and [stored](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/db_prep.R) in an sqlite database.
 
-## Data tables:
+***
+
+## Data tables
 ### Spatial
 * lat - latitude
 * lon - longitude
