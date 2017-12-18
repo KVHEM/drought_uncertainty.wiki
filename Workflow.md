@@ -1,7 +1,7 @@
 ### Database 
-The following scripts used in the building can be found in the [bin](https://github.com/KVHEM/drought_uncertainty/tree/master/database/bin) directory:
+The following scripts are used in the building can be found in the [bin](https://github.com/KVHEM/drought_uncertainty/tree/master/database/bin) directory:
 
-[**import_data.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/import_data.R): Imports input, spatial and temporal data from the data repository.
+1. [**import_data.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/import_data.R): Imports input, spatial and temporal data from the data repository.
 
 [**import_data_ensemble.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/import_data.R): Imports ensemble simulations from the data repository (soil moisture and runoff).
 
