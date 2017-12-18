@@ -7,4 +7,4 @@ The following scripts are used in the building can be found in the [bin](https:/
 
 3. [**prepare_dbase.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/prepare_dbase.R): Copies imported data to the database (creates database).
 
-4. [**explore_dbase.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/explore_dbase.R): Simple commands to assess database content.
+4. [**explore_dbase.R**](https://github.com/KVHEM/drought_uncertainty/blob/master/database/bin/explore_dbase.R): Simple commands to assess and examine database content.
