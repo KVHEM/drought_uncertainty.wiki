@@ -2,26 +2,26 @@ Data were [imported](https://github.com/KVHEM/drought_uncertainty/blob/master/da
 
 ***
 
-## Data tables
-### Spatial
+## Database tables
+### spat
 * lat - latitude
 * lon - longitude
 * CCM_LAB - regionalization (catchment areas)
 * REG - central europe / mediterranean
 * **sp_id** 
 
-### Temporal
+### temp
 * dtm - date in _year-month-day_ format
 * year
 * month
 * **temp_id**
 
-### Ensemble
+### ensemble
 * met - meteorological subset
 * par - parametrical subset
 * **ens_id**
 
-### Vars
+### vars
 * p - precipitation
 * pet - potential evapotranspiration
 * q - runoff
