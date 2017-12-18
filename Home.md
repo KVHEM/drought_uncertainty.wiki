@@ -4,5 +4,8 @@ Our aim is to estimate the uncertainty in the [mhm model simulation results](htt
 
 To achieve this:
 
-1. A database was [designed](https://github.com/KVHEM/drought_uncertainty/wiki/Database-design) and developed.
+1. A database was [designed](https://github.com/KVHEM/drought_uncertainty/wiki/Database-structure) and developed.
 2. Relevant [literature](https://github.com/KVHEM/drought_uncertainty/wiki/Literature-review) has been carefully studied.
+3. _To be filled._
+
+To reproduce the analysis and follow the code development please read the [workflow](https://github.com/KVHEM/drought_uncertainty/wiki/Workflow) document.
