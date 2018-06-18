@@ -8,4 +8,4 @@ To achieve this:
 2. Relevant [literature](https://github.com/KVHEM/drought_uncertainty/wiki/Literature-review) has been carefully studied.
 3. _To be continued..._
 
-To reproduce the analysis and follow the code development please read the [workflow](https://github.com/KVHEM/drought_uncertainty/wiki/Workflow) document.
+To reproduce the analysis and follow the code development please read the [workflow](https://github.com/KVHEM/drought_uncertainty/wiki/Workflow) and [git branch workflow](https://github.com/KVHEM/RUserGroup/wiki/Feature-Branch-Workflow) documents.
