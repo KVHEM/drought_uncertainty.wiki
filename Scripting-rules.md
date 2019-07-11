@@ -4,7 +4,8 @@ The specifics were discussed. Further changes are possible.
 ## **Notation**
 Use the snake notation in names -- separate the words with underscores.
 
-*example:*     
+*Example:*  
+   
 `lower_case_with_underscores <- function(x)`
 
 ## **Line length**
@@ -15,13 +16,16 @@ Always place space after comma.
 
 
 Place spaces around all binary operators =, <, >, !=, etc.     
-*example:*        
+
+*Example:*        
 `x > y`     
 `(x || y) > z`     
 
 ## Assignment operators
 Assignment op. have to always be surrounded with empty spaces.     
-*example:*      
+
+*Example:*      
+
 `const_x <- 5.451`
 
 ## Indentation
@@ -30,7 +34,9 @@ Indent with two spaces. A tab could be a different number of columns depending o
 ## Braces
 ### Curly braces    
 Opening curly brace should never go on its own line. The closing one always should.    
-*example:*      
+
+*Example:*      
+
 ```
 for (i in 1:20) {      
   a[i] <- b      
@@ -38,7 +44,9 @@ for (i in 1:20) {
 ```
 ### Lonely else
 Always surround else with braces.     
-*example:*      
+
+*Example:*   
+   
 ```
 if (condition) {
 ...
@@ -46,12 +54,31 @@ if (condition) {
 ...
 }
 ```
+## Variable Names
+### General points 
+
+* A variable name should describe the entity the variable represents.
+* Prioritize how easy your code is to understand over how quickly you can write the code.
+* Use consistent standards throughout a project to minimize the cognitive burden of small decisions.
+
+### Specific points
+
+* Use descriptive variable names
+* Use function parameters or named constants instead of “magic” numbers
+* Don’t use machine-learning specific abbreviations
+* Describe what an equation or model represents with variable names
+* Put aggregations at the end of variable names
+* Use item_count instead of num
+* Use descriptive loop indexes instead of i, j, k.
+* Adopt conventions for naming and formatting across a project
 
 ## Documentation
 ### Comments
 Use comments wherever the code chunk is not understandable on first sight.
 When creating new function, next first line should give a comprehensive.       
-*example:*        
+
+*Example:*        
+
 ```
 # Create histogram of frequency of campaigns.
 hist(df$pct.spent,
@@ -62,7 +89,9 @@ hist(df$pct.spent,
 ```
 ### Function documentation
 Try to describe function purpose and properties in the defintion.     
-*example:*      
+
+*Example:*      
+
 ```
 dot_product <- function(x, y, ) {
 # Computes dot product of two vector inputs.
